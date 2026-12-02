@@ -1,0 +1,12 @@
+# 系统与临时文件
+Thumbs.db
+*.tmp
+*.log
+
+# 依赖目录
+node_modules/
+
+# 密钥与配置（最重要）
+.env
+.env.*
+secret.txt
